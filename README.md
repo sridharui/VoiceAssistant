@@ -3,7 +3,7 @@
 A Python-based personal voice assistant that can perform tasks like searching the web, playing YouTube videos, answering questions, setting reminders, and more — all using simple voice commands.
 
 🚀 Features
-- Speech Recognition: Understands and processes your spoken commands.
+- Speech Recognition: Understands and processes your spoken commands. 
 - Text-to-Speech: Responds to you with a natural-sounding voice.
 - Wikipedia Search: Fetches quick facts from Wikipedia.
 - YouTube Control: Plays videos or searches on YouTube.
